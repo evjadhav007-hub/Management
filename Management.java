@@ -86,7 +86,7 @@ public class Management  // Main class
 
         System.out.println("Total Salary: " + total);
         System.out.println("Average Salary: " + average);
-        
+    
         sc.close();
 
     }
